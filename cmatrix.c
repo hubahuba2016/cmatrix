@@ -22,7 +22,8 @@
 */
 
 #define NCURSES_WIDECHAR 1
-
+#include <wchar.h>
+#include <locale.h>
 #include <errno.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -238,6 +239,13 @@ void var_init() {
 
         /* And set updates[] array for update speed. */
         updates[j] = (int) rand() % 3 + 1;
+        const wchar_t *kanji =
+    L"日月火水木金土"
+    L"山川田人心"
+    L"愛夢龍神"
+    L"あいうえお"
+    L"カキクケコ"
+    L"漢字日本語";
     }
 
 }
